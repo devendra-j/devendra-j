@@ -15,8 +15,8 @@
   <a href="https://www.linkedin.com/in/devendra-j/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:jeware5163@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jeware5163@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=flat&logo=gmail&logoColor=white" />
   </a>
 </p>
 
