@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/devendra-j">
+  <a href="https://www.linkedin.com/in/devendra-j/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:jeware5163@gmail.com">
@@ -140,7 +140,7 @@ Dr. Babasaheb Ambedkar Technological University, Lonere
 
 ## 📫 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/devendra-j)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/devendra-j/)
 - Email: jeware5163@gmail.com
 - GitHub: [@devendrajeware](https://github.com/devendra-j)
 
