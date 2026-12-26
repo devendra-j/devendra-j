@@ -142,7 +142,7 @@ Dr. Babasaheb Ambedkar Technological University, Lonere
 
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/devendra-j/)
 - Email: jeware5163@gmail.com
-- GitHub: [@devendrajeware](https://github.com/devendra-j)
+- GitHub: [@devendra-j](https://github.com/devendra-j)
 
 ---
 
